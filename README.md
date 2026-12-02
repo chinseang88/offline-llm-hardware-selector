@@ -113,4 +113,4 @@ Add a row to the relevant CSV with a primary source URL, run the matching `verif
 
 ## License
 
-MIT – see [LICENSE](LICENSE). Spec data remain © their respective vendors; quoted for interoperability/planning purposes.
+All rights reserved. See [LICENSE](LICENSE). Spec data remain © their respective vendors; quoted for interoperability/planning purposes.
